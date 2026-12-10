@@ -23,15 +23,22 @@ export default function Footer() {
     <footer className="bg-espresso text-ivory">
       <Container className="grid gap-10 border-t border-ivory/15 py-12 md:grid-cols-3 md:gap-12">
         <div className="order-3 flex items-center justify-center md:order-1 md:justify-start">
-          <img
-            src={`${import.meta.env.BASE_URL}logo_footer.png`}
-            alt="SwissAustral Eterja SC"
-            width={1473}
-            height={613}
-            loading="lazy"
-            decoding="async"
-            className="w-full max-w-[220px]"
-          />
+          <a
+            href="https://www.swissaustral.com"
+            aria-label="SwissAustral"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src={`${import.meta.env.BASE_URL}logo_footer.png`}
+              alt="SwissAustral Eterja SC"
+              width={1473}
+              height={613}
+              loading="lazy"
+              decoding="async"
+              className="w-full max-w-[220px]"
+            />
+          </a>
         </div>
 
         <div className="order-1 md:order-2">

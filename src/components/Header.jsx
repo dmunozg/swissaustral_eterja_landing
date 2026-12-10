@@ -4,7 +4,10 @@ export default function Header() {
   return (
     <header className="absolute inset-x-0 top-0 z-20">
       <Container className="flex items-center justify-between py-6">
-        <a href="#top" className="flex flex-col leading-none">
+        <a
+          href="https://www.swissaustral.com"
+          className="flex flex-col leading-none"
+        >
           <img
             src={`${import.meta.env.BASE_URL}logo_header.png`}
             alt="SWISSAUSTRAL®"
